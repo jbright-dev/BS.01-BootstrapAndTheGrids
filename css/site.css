@@ -1,0 +1,35 @@
+
+
+    main>.container {
+        padding: 60px 15px 0;
+        margin-bottom: 5rem;
+    }
+    body>main{
+        margin-top: 20px;
+        margin-bottom: 60px;
+    }
+    .homeBG{
+    width: 100%;
+    background: url("/img/OTG.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    }
+
+    .heroText{
+    font-family: "Shrikhand", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(239, 242, 240);
+    ;
+    }
+    .minHeight{
+        min-height: 80vh;
+    }
+    .sticky-footer {
+        position: sticky;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+    }
